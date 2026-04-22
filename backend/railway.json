@@ -1,0 +1,26 @@
+{
+  "$schema": "https://railway.app/railway.schema.json",
+  "build": {
+    "builder": "DOCKERFILE",
+    "dockerfilePath": "Dockerfile"
+  },
+  "deploy": {
+    "numReplicas": 1,
+    "autoscale": {
+      "min": 1,
+      "max": 3
+    },
+    "restartPolicyType": "ON_FAILURE",
+    "restartPolicyMaxRetries": 10
+  },
+  "domains": [
+    {
+      "hostname": "api.appointmentbooker.ai",
+      "path": "/"
+    }
+  ],
+  "variables": {
+    "AB_ENVIRONMENT": "production",
+    "AB_DEBUG": "false"
+  }
+}

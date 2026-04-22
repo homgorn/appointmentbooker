@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI appointment booking for home services. Never miss another call. $67/month replaces $30K/year receptionist. Works 24/7.">
+    <meta name="keywords" content="AI booking, appointment scheduler, home services AI, HVAC booking, plumber scheduling, AI receptionist">
+    <meta name="author" content="AppointmentBooker AI">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://appointmentbooker.ai">
+    <meta property="og:title" content="AppointmentBooker AI — Never Miss Another Call">
+    <meta property="og:description" content="$47/mo AI booking agent. Answers calls, checks calendar, confirms appointments. 24/7.">
+    
+    <link rel="canonical" href="https://appointmentbooker.ai">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%2310B981'/%3E%3Ctext x='50' y='62' font-size='35' fill='white' text-anchor='middle'%3E📅%3C/text%3E%3C/svg%3E">
+    
+    <title>AppointmentBooker AI — Never Miss Another Call | $67/month</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        :root {
+            --primary: #10B981;
+            --primary-dark: #059669;
+            --primary-light: #34D399;
+            --dark: #1F2937;
+            --dark-light: #374151;
+            --gray: #6B7280;
+            --gray-light: #9CA3AF;
+            --gray-100: #F3F4F6;
+            --gray-200: #E5E7EB;
+            --white: #FFFFFF;
+            --accent: #F59E0B;
+        }
+        
+        html { scroll-behavior: smooth; }
+        
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+        }
+        
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+        
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--gray-200);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            text-decoration: none;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 16px;
+            text-decoration: none;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s;
+        }
+        
+        .btn-primary {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .btn-secondary {
+            background: var(--gray-100);
+            color: var(--dark);
+        }
+        
+        .hero {
+            padding: 140px 0 80px;
+            background: linear-gradient(135deg, #ECFDF5 0%, #D1FAE5 100%);
+        }
+        
+        .hero-content { max-width: 600px; }
+        
+        .hero h1 {
+            font-size: clamp(36px, 5vw, 52px);
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+        
+        .hero h1 span {
+            color: var(--primary-dark);
+        }
+        
+        .hero .subtitle {
+            font-size: 20px;
+            color: var(--gray);
+            margin-bottom: 32px;
+        }
+        
+        .problem {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .problem-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-top: 40px;
+        }
+        
+        .problem-card {
+            padding: 24px;
+            background: #FEF2F2;
+            border-radius: 16px;
+            border-left: 4px solid var(--accent);
+        }
+        
+        .problem-card h3 { font-size: 18px; margin-bottom: 8px; }
+        .problem-card p { color: var(--gray); font-size: 15px; }
+        
+        .solution {
+            padding: 80px 0;
+            background: var(--gray-100);
+        }
+        
+        .solution-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+        }
+        
+        .solution h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        
+        .solution-list { list-style: none; }
+        
+        .solution-list li {
+            padding: 12px 0;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 18px;
+        }
+        
+        .solution-list li::before {
+            content: '✓';
+            background: var(--primary);
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+        }
+        
+        .demo-box {
+            background: white;
+            padding: 32px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .demo-label {
+            font-size: 14px;
+            color: var(--gray);
+            margin-bottom: 8px;
+        }
+        
+        .demo-avatar {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 16px;
+            background: var(--gray-100);
+            border-radius: 12px;
+            margin-bottom: 12px;
+        }
+        
+        .demo-avatar .avatar {
+            width: 40px;
+            height: 40px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+        }
+        
+        .demo-text {
+            font-size: 15px;
+            color: var(--dark);
+        }
+        
+        .demo-text.call {
+            background: #ECFDF5;
+            border-left: 3px solid var(--primary);
+        }
+        
+        .demo-text.res {
+            background: var(--gray-100);
+            border-left: 3px solid var(--gray);
+        }
+        
+        .pricing {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            max-width: 800px;
+            margin: 40px auto 0;
+        }
+        
+        .pricing-card {
+            background: var(--gray-100);
+            padding: 32px;
+            border-radius: 20px;
+            text-align: center;
+        }
+        
+        .pricing-card.featured {
+            background: var(--primary);
+            color: white;
+        }
+        
+        .pricing-card.featured .price,
+        .pricing-card.featured .setup {
+            color: white;
+        }
+        
+        .pricing-card h3 { font-size: 20px; margin-bottom: 8px; }
+        .pricing-card .price { font-size: 36px; font-weight: 800; }
+        .pricing-card .setup { font-size: 16px; color: var(--gray); }
+        
+        .pricing-features {
+            list-style: none;
+            text-align: left;
+            margin: 24px 0;
+        }
+        
+        .pricing-features li {
+            padding: 8px 0;
+            font-size: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        
+        .pricing-features li::before {
+            content: '✓';
+            font-weight: 700;
+        }
+        
+        .pricing-card.featured .pricing-features li::before { color: white; }
+        
+        .cta {
+            padding: 80px 0;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            text-align: center;
+            color: white;
+        }
+        
+        .cta h2 { font-size: 40px; font-weight: 800; margin-bottom: 16px; }
+        .cta p { font-size: 20px; opacity: 0.9; margin-bottom: 32px; }
+        
+        .cta-form {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+        
+        .cta-form input {
+            padding: 16px 20px;
+            border-radius: 12px;
+            border: none;
+            font-size: 16px;
+            width: 300px;
+        }
+        
+        footer {
+            padding: 40px 0;
+            background: var(--dark);
+            color: white;
+            text-align: center;
+        }
+        
+        footer p { opacity: 0.6; font-size: 14px; }
+        
+        @media (max-width: 768px) {
+            .problem-grid,
+            .pricing-grid,
+            .solution-content { grid-template-columns: 1fr; }
+            .cta-form { flex-direction: column; align-items: center; }
+            .cta-form input { width: 100%; max-width: 300px; }
+        }
+    </style>
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "AppointmentBooker AI",
+        "applicationCategory": "BusinessApplication",
+        "description": "AI appointment booking for home services. $47/month replaces $30K/year receptionist.",
+        "url": "https://appointmentbooker.ai",
+        "offers": {
+            "@type": "Offer",
+            "price": "47",
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock"
+        }
+    }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <a href="/" class="logo">
+                    <div class="logo-icon">📅</div>
+                    AppointmentBooker AI
+                </a>
+                <a href="#cta" class="btn btn-primary">Get Started</a>
+            </nav>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Never miss another <span>appointment call</span></h1>
+                <p class="subtitle">Your AI booking agent answers calls 24/7, checks real-time availability, and confirms appointments. Replaces $30K/year receptionist for $67/month.</p>
+                
+                <a href="#cta" class="btn btn-primary">Start Free Trial</a>
+                <p style="font-size: 14px; color: var(--gray); margin-top: 16px;">🔒 No credit card required • 14-day free trial</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="problem">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 32px; font-weight: 800;">The problem every home service business owner knows</h2>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <h3>📞 Missed calls</h3>
+                    <p>"I was on another call and they hung up" — happens 30% of the time</p>
+                </div>
+                <div class="problem-card">
+                    <h3>💬 Endless texting</h3>
+                    <p>"What about Tuesday at 2pm? No wait I meant 3pm" — scheduling takes 2hr/day</p>
+                </div>
+                <div class="problem-card">
+                    <h3>🤦‍♀️ No-shows</h3>
+                    <p>Customers "forgot" — because nothing was confirmed properly</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="solution">
+        <div class="container">
+            <div class="solution-content">
+                <div class="solution-text">
+                    <h2>Your AI receptionist that actually books</h2>
+                    <ul class="solution-list">
+                        <li>Answers 24/7 — even nights and weekends</li>
+                        <li>Checks your real Google Calendar availability</li>
+                        <li>Confirms appointments instantly</li>
+                        <li>Sends SMS reminders to customers</li>
+                        <li>You get notification after every booking</li>
+                    </ul>
+                </div>
+                
+                <div class="demo-box">
+                    <div class="demo-label">Here's how it works:</div>
+                    
+                    <div class="demo-avatar">
+                        <div class="avatar">👤</div>
+                        <span style="color: var(--gray);">Customer calls</span>
+                    </div>
+                    <div class="demo-text call" style="padding: 12px; border-radius: 8px; margin-bottom: 12px;">
+                        "Hi, I need my AC fixed. When can you come?"
+                    </div>
+                    
+                    <div class="demo-avatar">
+                        <div class="avatar">🤖</div>
+                        <span style="color: var(--gray);">AI responds</span>
+                    </div>
+                    <div class="demo-text call" style="padding: 12px; border-radius: 8px; margin-bottom: 12px; background: #ECFDF5;">
+                        "I have Thursday at 2pm or 4pm available. Which works for you?"
+                    </div>
+                    
+                    <div class="demo-avatar">
+                        <div class="avatar">👤</div>
+                        <span style="color: var(--gray);">Customer</span>
+                    </div>
+                    <div class="demo-text call" style="padding: 12px; border-radius: 8px; margin-bottom: 12px;">
+                        "2pm works"
+                    </div>
+                    
+                    <div style="background: var(--primary); color: white; padding: 12px; border-radius: 8px; font-weight: 600;">
+                        ✓ Appointment confirmed for Thursday 2pm
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 32px; font-weight: 800;">Simple, transparent pricing</h2>
+            <p style="text-align: center; color: var(--gray); margin-top: 12px;">No hidden fees. Cancel anytime.</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Solo</h3>
+                    <div class="setup">$297 one-time setup</div>
+                    <div class="price">$47<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>1 phone number</li>
+                        <li>75 calls/month</li>
+                        <li>AI intent routing (TRACER)</li>
+                        <li>Google Calendar sync</li>
+                        <li>SMS notifications</li>
+                        <li>Dashboard access</li>
+                    </ul>
+                    <a href="#cta" class="btn btn-secondary" style="width: 100%;">Start Free</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <h3>Team</h3>
+                    <div class="setup">$797 one-time setup</div>
+                    <div class="price">$147<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>1 phone number</li>
+                        <li>200 calls/month</li>
+                        <li>Multi-tech scheduling</li>
+                        <li>Priority support</li>
+                        <li>Everything in Solo</li>
+                    </ul>
+                    <a href="#cta" class="btn" style="width: 100%; background: white; color: var(--primary);">Start Free</a>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Agency</h3>
+                    <div class="setup">$1,497 setup</div>
+                    <div class="price">$297<span>/mo</span></div>
+                    <ul class="pricing-features">
+                        <li>Unlimited calls</li>
+                        <li>Multiple locations</li>
+                        <li>White-label</li>
+                        <li>Dedicated support</li>
+                        <li>Custom integrations</li>
+                    </ul>
+                    <a href="#cta" class="btn btn-secondary" style="width: 100%;">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="cta" id="cta">
+        <div class="container">
+            <h2>Ready to stop missing calls?</h2>
+            <p>Start your 14-day free trial. No credit card required.</p>
+            
+            <form class="cta-form" onsubmit="handleForm(event)">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="btn" style="background: white; color: var(--primary);">Get Started Free</button>
+            </form>
+        </div>
+    </section>
+    
+    <section style="background: var(--gray-100); padding: 60px 0;">
+        <div class="container">
+            <h2 style="text-align: center; font-size: 32px; margin-bottom: 32px;">Trusted by home service businesses</h2>
+            <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: center;">
+                <div><div style="font-size: 36px; font-weight: 800; color: var(--primary);">30%</div><div style="color: var(--gray);">fewer missed calls</div></div>
+                <div><div style="font-size: 36px; font-weight: 800; color: var(--primary);">3hr</div><div style="color: var(--gray);">saved daily</div></div>
+                <div><div style="font-size: 36px; font-weight: 800; color: var(--primary);">15+</div><div style="color: var(--gray);">more bookings/month</div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: var(--dark); padding: 60px 0; color: white;">
+        <div class="container" style="text-align: center;">
+            <h2 style="font-size: 28px; margin-bottom: 16px;">Questions?</h2>
+            <p style="color: var(--gray-light); margin-bottom: 24px;">We're here to help.</p>
+            <div style="display: flex; justify-content: center; gap: 32px; flex-wrap: wrap;">
+                <a href="mailto:refertur@gmail.com" style="color: var(--primary-light); text-decoration: none;">📧 refertur@gmail.com</a>
+                <a href="https://t.me/realhikaz" target="_blank" style="color: var(--primary-light); text-decoration: none;">💬 t.me/realhikaz</a>
+                <a href="https://github.com/homgorn" target="_blank" style="color: var(--primary-light); text-decoration: none;">🐙 github.com/homgorn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 AppointmentBooker AI. All rights reserved.</p>
+            <p style="font-size: 12px; color: var(--gray); margin-top: 8px;">
+                <a href="/terms/TOS.html" style="color: var(--gray);">Terms</a> • 
+                <a href="/terms/PRIVACY.html" style="color: var(--gray);">Privacy</a> • 
+                <a href="/terms/TCPA.html" style="color: var(--gray);">TCPA</a>
+            </p>
+        </div>
+    </footer>
+    
+    <script>
+        function handleForm(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('input').value;
+            alert('Thanks! We\'ll be in touch at ' + email + ' within 24 hours.');
+        }
+    </script>
+</body>
+</html>
